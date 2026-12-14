@@ -1,0 +1,37 @@
+/* element, class, ID, descendant, dan multiple selector */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Trebuchet MS", sans-serif; font-size: 15px; background: #f2f4fb; color: rgb(30, 34, 60); }
+#kepala { position: sticky; top: 0; z-index: 10; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 12px 24px; background: #2b2f77; }
+nav { display: flex; flex-wrap: wrap; gap: 8px; }
+nav a { color: #fff; text-decoration: none; padding: 8px 12px; border-radius: 6px; }
+nav a:hover { background: rgba(255, 255, 255, 0.18); }
+main { max-width: 1100px; margin: 0 auto; padding: 24px; }
+h1, h2 { font-weight: 700; margin-top: 0; }
+footer { text-align: center; padding: 20px; }
+.card { background: #fff; padding: 20px; margin-bottom: 20px; border: 1px solid rgba(43, 47, 119, 0.12); border-radius: 10px; box-shadow: 0 4px 14px rgba(43, 47, 119, 0.1); }
+.sempit { max-width: 420px; margin: 0 auto; text-align: center; }
+fieldset { display: grid; gap: 12px; border: 1px solid #c9cdea; border-radius: 8px; text-align: left; }
+legend { font-weight: bold; }
+input, select { font: inherit; padding: 8px; border: 1px solid #b9bedf; border-radius: 6px; }
+fieldset > label { display: grid; gap: 4px; }
+.pilihan label { margin-right: 14px; display: inline-block; }
+.pesan { color: #c62828; margin: 0; }
+button { font: inherit; padding: 10px 18px; border: 0; border-radius: 6px; background: #ffc53d; cursor: pointer; }
+button:hover, .hapus:hover { opacity: 0.8; }
+button:active, a:active { transform: scale(0.96); }
+.statistik { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+.statistik .card { position: relative; }
+.badge { position: absolute; top: 12px; right: 12px; padding: 3px 10px; border-radius: 20px; background: #ffc53d; font-size: 12px; }
+.gulir { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #d5d8ee; padding: 9px; text-align: left; }
+th { background: #e4e6f7; }
+.data tr:nth-child(even) { background: #f6f7fd; }
+.kotak { float: left; width: 48%; margin-right: 2%; background: #fff; padding: 16px; border-left: 5px solid #2b2f77; }
+.bersih { clear: both; }
+li:first-child { font-weight: bold; }
+li:last-child { color: #2b2f77; }
+.cari { display: flex; flex-wrap: wrap; gap: 10px; }
+.cari input { flex: 1; }
+.hapus { color: #c62828; }
+@media (max-width: 600px) { .kotak { width: 100%; } }
